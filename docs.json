@@ -58,6 +58,7 @@
               "ar/site/elements-manager",
               "ar/site/maintenance-mode",
               "ar/site/pages",
+              "ar/site/menus",
               "ar/site/popups",
               "ar/site/media",
               "ar/site/blog"
@@ -146,6 +147,7 @@
               "en/site/elements-manager",
               "en/site/maintenance-mode",
               "en/site/pages",
+              "en/site/menus",
               "en/site/popups",
               "en/site/media",
               "en/site/blog"
