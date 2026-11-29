@@ -59,7 +59,7 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 | Store design | تصميم المتجر | Menu group → Pages, Ready-made templates, Menus, Popups |
 | Pages | الصفحات | Edited with the Builder |
 | Ready-made templates | القوالب الجاهزة | Template library |
-| Menus | القوائم | The links of the store's header (and footer). Doc page: `site/menus`. Header = الهيدر, footer = الفوتر, Main menu = القائمة الرئيسية |
+| Menus | القوائم | The links of the store's header (and footer). Doc page: `site/menus`. Header = الهيدر, footer = الفوتر. Every store has two menus: Main menu = القائمة الرئيسية (the header's) and Footer menu = قائمة الفوتر (the footer's main list of links) |
 | Popups | النوافذ المنبثقة | |
 | the Builder | البلدر | The page editor (white-label of Breakdance); reached via Store design → Pages |
 | Builder library | مكتبة البلدر | |
