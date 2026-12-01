@@ -43,7 +43,8 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 | Store | المتجر | Menu group → Payments (الدفع), Shipping (الشحن) |
 | Payments | الدفع | Under Store. Doc page: `store/payments` |
 | Cash on delivery | الدفع عند الاستلام | On Store → Payments; an on/off switch |
-| Online payments | الدفع أونلاين | One provider at a time — Kashier in Egypt: Card, Mobile Wallet, ValU, Souhoola, Aman, Contact Now. No deposits, no bank transfer |
+| Vodafone Cash and InstaPay | فودافون كاش وإنستاباي | Section on Store → Payments (EGP stores only), between Cash on delivery and Online payments. The customer transfers straight to the merchant's wallet number or InstaPay address; the order arrives **On hold / معلّق** and the merchant confirms from the order's **Payment / الدفع** card (**Money received, confirm order / المبلغ وصل، أكّد الطلب** · **Money not received, cancel order / المبلغ ما وصلش، الغي الطلب**). No provider, no receipt upload; not part of the one-provider rule |
+| Online payments | الدفع أونلاين | One provider at a time — Kashier in Egypt: Card, Mobile Wallet, ValU, Souhoola, Aman, Contact Now. No deposits, no bank transfer by account number |
 | Shipping / delivery | الشحن / التوصيل | Under Store |
 | Products | المنتجات | Menu group → Categories, Product options, Reviews, Discounts |
 | Categories | الأقسام | Singular القسم. Was التصنيفات until 2026-10-26 |

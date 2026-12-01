@@ -1,6 +1,6 @@
 ---
 title: "Payments"
-description: "Choose how your customers pay at checkout: cash on delivery, or online by card, mobile wallet, or installments. Turn each method on or off in Store → Payments."
+description: "Choose how your customers pay at checkout: cash on delivery, a transfer to your Vodafone Cash wallet or InstaPay, or online by card, mobile wallet, or installments. Turn each method on or off in Store → Payments."
 ---
 
 **Payments (الدفع)** is where you choose how your customers pay when they order. You'll find it in your **site dashboard** under **Store → Payments (المتجر ← الدفع)**. Turn a method on and it shows up at checkout right away; turn it off and it disappears.
@@ -9,26 +9,80 @@ description: "Choose how your customers pay at checkout: cash on delivery, or on
   This page is about how **your customers** pay you. Paying for your Glowply subscription is something else — see [Billing & payments](/en/account/billing-and-payments).
 </Info>
 
-## Two ways customers can pay
+## Three ways customers can pay
 
-<CardGroup cols={2}>
+<CardGroup cols={3}>
   <Card title="Cash on delivery" icon="money-bill">
     The customer orders now and pays when the order arrives — in cash, or another way you accept on delivery.
+  </Card>
+  <Card title="Vodafone Cash and InstaPay" icon="mobile-screen">
+    The customer sends the money straight to your wallet or bank account, and you confirm it arrived.
   </Card>
   <Card title="Online payments" icon="credit-card">
     The customer pays when they order — by card, mobile wallet, or installments.
   </Card>
 </CardGroup>
 
-You can offer both, or just one.
+You can offer all three, or any of them.
 
 ## Cash on delivery
 
 **Cash on delivery (الدفع عند الاستلام)** is the simplest option: the customer orders now and pays when the order reaches them. Use its switch to turn it on or off.
 
 <Tip>
-  Want every order paid upfront? Turn **Cash on delivery** off and keep online payments on. Customers then pay when they order.
+  Want every order paid upfront? Turn **Cash on delivery** off and keep online payments, Vodafone Cash or InstaPay on. Customers then pay when they order.
 </Tip>
+
+## Vodafone Cash and InstaPay
+
+With **Vodafone Cash and InstaPay (فودافون كاش وإنستاباي)** the customer sends the order total straight to your wallet or your bank account, and you confirm that it arrived. No payment provider sits in between, so there is nothing to sign up for. You can switch on either one or both, together with cash on delivery and with online payments.
+
+<Note>
+  This section appears on stores that sell in Egyptian pounds (EGP).
+</Note>
+
+### Set up a method
+
+<Steps>
+  <Step title="Open its form">
+    In **Store → Payments**, press **Configure (إعداد)** next to **Vodafone Cash (فودافون كاش)** or **InstaPay (إنستاباي)**.
+  </Step>
+  <Step title="Enter where the money goes">
+    - **Vodafone Cash:** your **Wallet number (رقم المحفظة)** and, if you like, the **Name on the wallet (الاسم اللي على المحفظة)**.
+    - **InstaPay:** your **InstaPay address or mobile number (عنوان إنستاباي أو رقم الموبايل)** — an address looks like `name@instapay` — and the **Account holder name (اسم صاحب الحساب)**.
+
+    You can add a **Note for the customer (ملاحظة للعميل)**, for example asking them to send a screenshot of the transfer on WhatsApp.
+  </Step>
+  <Step title="Save">
+    Press **Save (حفظ)**. The first time you save a method's details, it is switched on for you. After that, use its switch to turn it off or on.
+  </Step>
+</Steps>
+
+A method shows at checkout only while its switch is on and its details are filled in.
+
+### What the customer does
+
+At checkout the customer picks the method and sees your number or address with a **Copy (نسخ)** button, the name on the account, the amount to send, and three short steps. They send the money from their own wallet or banking app, then write who it came from — the number they paid from for Vodafone Cash, or their name or InstaPay address for InstaPay — and the transaction number if they have it. After they order, the same details stay on their order confirmation page.
+
+### Confirm that the money arrived
+
+Orders paid this way arrive **On hold (معلّق)** and wait for you.
+
+<Steps>
+  <Step title="Open the order">
+    In **Orders (الطلبات)**, open the order. Its **Payment (الدفع)** card shows the method, the amount, the number or address it was sent to, who the customer says paid, and the transaction number, with the status **Waiting for you to confirm (مستني تأكيدك)**.
+  </Step>
+  <Step title="Check your wallet or banking app">
+    Look for a transfer of that amount from that number or name.
+  </Step>
+  <Step title="Confirm or cancel">
+    Press **Money received, confirm order (المبلغ وصل، أكّد الطلب)** and the order moves to **processing**, ready to prepare and ship. If the money did not arrive, press **Money not received, cancel order (المبلغ ما وصلش، الغي الطلب)**: the order is cancelled and its products go back to stock.
+  </Step>
+</Steps>
+
+<Warning>
+  Your store can't see inside your wallet or bank account. It records what the customer wrote; only you can tell whether the money arrived. Confirm an order only after you've seen the transfer.
+</Warning>
 
 ## Online payments
 
@@ -53,19 +107,30 @@ Turn off any method you don't want to offer. To stop online payments altogether,
 
 ## What isn't available
 
-- **Deposits or part payments.** A customer pays either the full amount online when they order, or on delivery. You can't collect a deposit first and the rest later.
-- **Bank transfer** isn't offered as a payment method.
+- **Deposits or part payments.** A customer pays the full amount: online, by Vodafone Cash or InstaPay, or on delivery. You can't collect a deposit first and the rest later.
+- **A receipt image at checkout.** With Vodafone Cash and InstaPay the customer writes who the transfer came from and its transaction number; they can't attach a screenshot. Use the **Note for the customer** to ask for one on WhatsApp.
+- **Bank transfer by account number** isn't offered as a payment method. To receive transfers into your bank account, use **InstaPay**.
 
 ## Common questions
 
 <AccordionGroup>
   <Accordion title="Can I ask customers for a deposit?">
-    Not at the moment — a customer pays either the full amount online or on delivery. If you want orders paid before you ship them, turn **Cash on delivery** off so customers pay online when they order.
+    Not at the moment — a customer pays the full amount: online, by Vodafone Cash or InstaPay, or on delivery. If you want orders paid before you ship them, turn **Cash on delivery** off so customers pay when they order.
 
     *Also asked: “Can customers pay part of the price upfront?”*
   </Accordion>
+  <Accordion title="Can customers pay me by Vodafone Cash or InstaPay without a payment provider?">
+    Yes. In **Store → Payments**, press **Configure** next to **Vodafone Cash** or **InstaPay**, enter your wallet number or InstaPay address, and save. Customers then send the money straight to you, and you confirm each transfer on its order. It works together with cash on delivery and with online payments. The steps are in the **Vodafone Cash and InstaPay** section above.
+
+    *Also asked: “How do I add Vodafone Cash to my store?” · “Can I take InstaPay without Kashier?”*
+  </Accordion>
+  <Accordion title="How do I know a customer really sent a Vodafone Cash or InstaPay transfer?">
+    Your store can't check that for you. The order's **Payment** card shows the amount, the number or name the customer says they paid from, and the transaction number if they gave one. Find that transfer in your wallet or banking app, then press **Money received, confirm order**. If it isn't there, contact the customer, or press **Money not received, cancel order**.
+
+    *Also asked: “The customer says they transferred but I got nothing — what do I do?”*
+  </Accordion>
   <Accordion title="Do I need to install a payment gateway?">
-    No. Payments are built into your store: you only choose which methods to offer here. One online provider can be active at a time.
+    No. Payments are built into your store: you only choose which methods to offer here. One online provider can be active at a time; Vodafone Cash and InstaPay don't count towards that limit.
   </Accordion>
   <Accordion title="A payment method doesn't show at checkout. Why?">
     Check that its switch is on in **Store → Payments**. Changes apply right away, so reload the checkout page to see them.
