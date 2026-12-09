@@ -86,6 +86,7 @@
           {
             "group": "التسويق",
             "pages": [
+              "ar/marketing/promote-your-store",
               "ar/marketing/seo",
               "ar/marketing/seo/search-appearance",
               "ar/marketing/seo/social-previews",
@@ -176,6 +177,7 @@
           {
             "group": "Marketing",
             "pages": [
+              "en/marketing/promote-your-store",
               "en/marketing/seo",
               "en/marketing/seo/search-appearance",
               "en/marketing/seo/social-previews",
