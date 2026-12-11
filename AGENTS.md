@@ -32,11 +32,12 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 | Subscription | الاشتراك | Trial → active → past due → cancelled |
 | free trial | الفترة التجريبية | Starts automatically when the site is created |
 | Wallet / wallet balance | المحفظة / رصيد المحفظة | Prepaid balance |
-| top up | شحن (المحفظة) | Self-serve in Subscription & Billing: cover next renewal, or 1 / 3 / 6 renewals, or a custom amount |
+| top up | شحن (المحفظة) | Self-serve in Subscription & Billing, tab **Top up balance / اشحن رصيد**: any amount within the range shown |
+| Subscription length | مدة اشتراك | The other tab: pay once for 1, 3 (launch offer, **First time only / أول مرة بس**), 6 or 12 months |
 | renewal | التجديد | Monthly; charged from the wallet, not a card |
 | past due | متأخر الدفع | Renewal failed (wallet too low) |
 | payment methods | بطاقة بنكية / محفظة موبايل | Bank card (Visa/Mastercard, instant) or mobile wallet (Vodafone Cash, Orange Cash) |
-| Plan | الباقة | One monthly plan |
+| Plan | الباقة | One plan: 699 EGP/month; 3 months 300 (once per account); 6 months 3,565 (save 15%); 12 months 5,872 (save 30%). As of 2026-12 |
 | Account (settings) | الحساب | Name/phone editable; email change via support |
 | Site management | إدارة الموقع | SSL, custom domain, open editor |
 | custom domain | النطاق المخصص | Requested via support, not self-serve |
@@ -46,8 +47,8 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 | Vodafone Cash and InstaPay | فودافون كاش وإنستاباي | Section on Store → Payments (EGP stores only), between Cash on delivery and Online payments. The customer transfers straight to the merchant's wallet number or InstaPay address; the order arrives **On hold / معلّق** and the merchant confirms from the order's **Payment / الدفع** card (**Money received, confirm order / المبلغ وصل، أكّد الطلب** · **Money not received, cancel order / المبلغ ما وصلش، الغي الطلب**). No provider, no receipt upload; not part of the one-provider rule |
 | Online payments | الدفع أونلاين | One provider at a time — Kashier in Egypt: Card, Mobile Wallet, ValU, Souhoola, Aman, Contact Now. No deposits, no bank transfer by account number |
 | Shipping / delivery | الشحن / التوصيل | Under Store |
-| Products | المنتجات | Menu group → Categories, Product options, Reviews, Discounts |
 | Self shipping | الشحن الذاتي | Always on; the merchant ships the order themselves. The way to use a company that doesn't connect (Egypt Post) |
+| Products | المنتجات | Menu group → Categories, Product options, Reviews, Discounts |
 | Categories | الأقسام | Singular القسم. Was التصنيفات until 2026-10-26 |
 | Tags | الوسوم | |
 | Product options | خيارات المنتجات | **Was "Attributes" / الخصائص.** Size, color, etc. → product variations |
@@ -90,7 +91,7 @@ Product facts to keep accurate: address is always `<name>.myglowply.com`; curren
 - Bold for UI you click: **Top up** / **شحن**. Always give both the visible label and (where helpful) the other language in parentheses on first mention.
 - Use Mintlify components: `<Steps>` for procedures, `<Card>`/`<CardGroup>` for navigation, `<Note>`/`<Warning>`/`<Tip>` for callouts, `<Accordion>` for FAQs.
 - Reference the area explicitly: "In your **account portal**…" vs. "In your **site dashboard**…".
-- Don't hardcode prices/amounts that change — describe the model and link to the live pricing page.
+- Plan prices are written in two places only: `account/billing-and-payments` (section **Prices / الأسعار**, with an "as of" month) and the FAQ entry **How much does it cost? / كم تبلغ التكلفة؟** (EN + AR). When prices change, update both and the "as of" month. The live values are glowply.com's `glowply_wallet_settings` option (monthly amount, 6/12-month discounts, 3-month offer price); the billing screen rounds to whole pounds. Elsewhere, describe the model and link to the Prices section instead of repeating numbers.
 
 ## Content boundaries
 
