@@ -59,27 +59,63 @@ The **Shipping companies (شركات الشحن)** tab sets who delivers your or
 - **Self shipping (الشحن الذاتي)** is always on. You deliver orders yourself, at your prices on **Shipping prices**.
 - You can also connect a **shipping company** that delivers door to door, collects cash on delivery, and tracks each shipment. You need a business account with that company.
 
-**Aramex**, **DHL Express** and **J&T Express** each have a card with a **Connect (ربط)** button. Press it and enter your account details with that company. [Shipping companies](/en/store/shipping-companies) walks you through connecting each one, sending orders to it and printing the waybill.
+Four shipping companies connect to your store:
 
-To connect a company whose card shows a switch:
+| Company | How you connect it |
+|---|---|
+| **Bosta (بوسطة)** | Turn on its switch and paste your API key, below |
+| **Aramex (أرامكس)** | Press **Connect (ربط)** on its card |
+| **DHL Express** | Press **Connect (ربط)** on its card |
+| **J&T Express** | Press **Connect (ربط)** on its card |
+
+For Aramex, DHL Express and J&T Express, [Shipping companies](/en/store/shipping-companies) walks you through connecting each one, sending orders to it and printing the waybill.
+
+Each company is also an app. If its card shows **Turn on from Apps (شغّلها من التطبيقات)**, press it, turn the company on in **Apps (التطبيقات)**, then come back to this tab.
+
+Using another company, such as Egypt Post (البريد المصري)? See [Ship with any other company](#ship-with-any-other-company).
+
+### Connect Bosta
 
 <Steps>
   <Step title="Turn it on">
-    On the **Shipping companies** tab, turn on the company's switch.
+    On the **Shipping companies** tab, turn on Bosta's switch.
   </Step>
   <Step title="Enter your key">
-    Paste the **API key (مفتاح API)** from your account with the shipping company.
+    Paste the **API key (مفتاح API)** from your Bosta business account. On Bosta, it's under **Settings → App integrations**; Bosta texts a one-time code to the account owner's phone before it shows the key.
   </Step>
   <Step title="Choose how it works">
     - **Allow customers to open the package (السماح للعملاء بفتح الطرد)** — the courier lets the customer inspect the order before paying.
     - **Send new orders automatically (إرسال الطلبات الجديدة تلقائياً)** — every new order goes to the company on its own. Turned off, you send each order yourself from its order page.
   </Step>
   <Step title="Save">
-    Press **Save changes**. The company shows **Active** once it's connected, or **Needs setup (محتاج إعداد)** while it's on without a key.
+    Press **Save changes**. Bosta shows **Active** once it's connected, or **Needs setup (محتاج إعداد)** while it's on without a key.
   </Step>
 </Steps>
 
-Connecting a company doesn't switch self shipping off: you choose who ships each order. If a company shows **Contact us (كلمنا)** instead of a switch, [contact support](/en/contact-support) to set it up.
+Connecting a company doesn't switch self shipping off: you choose who ships each order.
+
+### Ship with any other company
+
+Only the four companies above connect to your store. Others, such as **Egypt Post (البريد المصري)**, offer no connection a store can use, so there's nothing to connect for them. You can still ship with them, under **Self shipping**:
+
+<Steps>
+  <Step title="Set your delivery price">
+    Under **Shipping prices**, set what customers pay for delivery, for example what the company charges you.
+  </Step>
+  <Step title="Confirm the order as self shipping">
+    Open the order, choose **Self shipping (الشحن الذاتي)** under **Shipping company**, and press **Confirm shipping (تأكيد الشحن)**. The order moves to **Shipped (تم الشحن)**.
+  </Step>
+  <Step title="Hand the parcel to the company">
+    Take it to the post office or the company's branch, or have them collect it, as you agreed with them.
+  </Step>
+  <Step title="Update the order yourself">
+    Your store doesn't follow these parcels. When the customer receives it, set the order to **Completed (مكتمل)**. If it comes back, set it to **Returned (مرتجع)**.
+  </Step>
+</Steps>
+
+<Tip>
+  The company gives you a tracking number when you hand the parcel in. Send it to your customer yourself, for example on WhatsApp.
+</Tip>
 
 ## Ship an order
 
@@ -115,6 +151,7 @@ Orders with a shipping company update on their own. You can also set these statu
 
 - **Delivery outside Egypt.** Prices and checkout cover Egypt's governorates.
 - **Prices by area, city or weight.** You set one price for every governorate, or one price per governorate.
+- **Connecting other shipping companies, such as Egypt Post.** Ship with them under self shipping; see [Ship with any other company](#ship-with-any-other-company).
 
 ## Common questions
 
@@ -136,6 +173,11 @@ Orders with a shipping company update on their own. You can also set these statu
   </Accordion>
   <Accordion title="Does Glowply deliver my orders for me?">
     You deliver them yourself by default. If you want a courier to deliver, collect cash and track your orders, connect a shipping company on the **Shipping companies** tab. See [Shipping companies](/en/store/shipping-companies).
+  </Accordion>
+  <Accordion title="I ship with Egypt Post, but it isn't on the list. What do I do?">
+    Use **Self shipping**. Egypt Post offers no connection a store can use, so it has no card. Open the order, choose **Self shipping**, press **Confirm shipping**, and hand the parcel in at the post office. Then set the order to **Completed** or **Returned** yourself. The same goes for any company that isn't on the list. Steps in [Ship with any other company](#ship-with-any-other-company).
+
+    *Also asked: “Egypt Post isn't on the shipping companies, what do I do?” · “Can I ship with a company that isn't listed?”*
   </Accordion>
 </AccordionGroup>
 
