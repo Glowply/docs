@@ -33,6 +33,28 @@ You can offer all three, or any of them.
   Want every order paid upfront? Turn **Cash on delivery** off and keep online payments, Vodafone Cash or InstaPay on. Customers then pay when they order.
 </Tip>
 
+### Ask for a deposit
+
+With **Require a deposit (اطلب عربون)** on, a cash-on-delivery customer pays part of the order by Vodafone Cash or InstaPay when they order, and pays the rest in cash to the courier. Set up [Vodafone Cash or InstaPay](#vodafone-cash-and-instapay) first: the deposit is paid by transfer.
+
+<Steps>
+  <Step title="Turn it on">
+    In **Store → Payments**, under **Cash on delivery**, turn on **Require a deposit (اطلب عربون)**. The form opens under it.
+  </Step>
+  <Step title="Choose the amount">
+    Under **Deposit amount (قيمة العربون)**, choose **The shipping fee (قيمة الشحن)**, **A fixed amount (مبلغ ثابت)** and write it in **Amount (EGP) (المبلغ (جنيه))**, or **A percentage of the order (نسبة من قيمة الطلب)** and write it in **Percentage (%) (نسبة مئوية (%))**. The deposit is rounded up to a whole pound and is never more than the order total.
+  </Step>
+  <Step title="Choose a minimum and how it's paid">
+    **Only for orders above (بس للطلبات اللي أكبر من)** is optional: smaller orders then pay everything on delivery. Under **Pay the deposit by (العميل يحوّل العربون بـ)**, tick **Vodafone Cash**, **InstaPay**, or both. Press **Save (حفظ)**.
+  </Step>
+</Steps>
+
+At checkout the customer sees the deposit to pay now and the rest to pay on delivery, then transfers the deposit the same way as a [full transfer](#what-the-customer-does). The order waits for you: open it, check the transfer, and press **Money received, confirm order (المبلغ وصل، أكّد الطلب)** on its **Payment (الدفع)** card. The order moves to processing and the card shows **Deposit received (العربون وصل)**, with the rest still to collect on delivery. If the deposit didn't arrive, press **Money not received, cancel order (المبلغ ما وصلش، الغي الطلب)**.
+
+<Note>
+  You can't send an order to a shipping company until you've confirmed its deposit. Once you do, the company collects only the rest. Orders don't ask for a deposit when they hold a digital product or only services, or a [Safka](/en/store/safka) product, or on a store that doesn't sell in Egyptian pounds.
+</Note>
+
 ## Vodafone Cash and InstaPay
 
 With **Vodafone Cash and InstaPay (فودافون كاش وإنستاباي)** the customer sends the order total straight to your wallet or your bank account, and you confirm that it arrived. No payment provider sits in between, so there is nothing to sign up for. You can switch on either one or both, together with cash on delivery and with online payments.
@@ -51,7 +73,7 @@ With **Vodafone Cash and InstaPay (فودافون كاش وإنستاباي)** t
     - **Vodafone Cash:** your **Wallet number (رقم المحفظة)** and, if you like, the **Name on the wallet (الاسم اللي على المحفظة)**.
     - **InstaPay:** your **InstaPay address or mobile number (عنوان إنستاباي أو رقم الموبايل)** — an address looks like `name@instapay` — and the **Account holder name (اسم صاحب الحساب)**.
 
-    You can add a **Note for the customer (ملاحظة للعميل)**, for example asking them to send a screenshot of the transfer on WhatsApp.
+    You can add a **Note for the customer (ملاحظة للعميل)**. Under **Transfer screenshot (صورة التحويل)**, choose whether customers attach a picture of their transfer at checkout: **Optional (اختياري)** (the starting choice), **Required (إلزامي)**, or **Don't ask (ما تطلبهاش)**.
   </Step>
   <Step title="Save">
     Press **Save (حفظ)**. The first time you save a method's details, it is switched on for you. After that, use its switch to turn it off or on.
@@ -62,7 +84,7 @@ A method shows at checkout only while its switch is on and its details are fille
 
 ### What the customer does
 
-At checkout the customer picks the method and sees your number or address with a **Copy (نسخ)** button, the name on the account, the amount to send, and three short steps. They send the money from their own wallet or banking app, then write who it came from — the number they paid from for Vodafone Cash, or their name or InstaPay address for InstaPay — and the transaction number if they have it. After they order, the same details stay on their order confirmation page.
+At checkout the customer picks the method and sees your number or address with a **Copy (نسخ)** button, the name on the account, the amount to send, and three short steps. They send the money from their own wallet or banking app, then write who it came from — the number they paid from for Vodafone Cash, or their name or InstaPay address for InstaPay — and the transaction number if they have it. Unless you chose **Don't ask**, they can also attach a screenshot of the transfer (JPG or PNG); with **Required** they can't order without one. After they order, the same details stay on their order confirmation page.
 
 ### Confirm that the money arrived
 
@@ -70,7 +92,7 @@ Orders paid this way arrive **On hold (معلّق)** and wait for you.
 
 <Steps>
   <Step title="Open the order">
-    In **Orders (الطلبات)**, open the order. Its **Payment (الدفع)** card shows the method, the amount, the number or address it was sent to, who the customer says paid, and the transaction number, with the status **Waiting for you to confirm (مستني تأكيدك)**.
+    In **Orders (الطلبات)**, open the order. Its **Payment (الدفع)** card shows the method, the amount, the number or address it was sent to, who the customer says paid, the transaction number, and the transfer screenshot if they attached one (press it to see it full size), with the status **Waiting for you to confirm (مستني تأكيدك)**.
   </Step>
   <Step title="Check your wallet or banking app">
     Look for a transfer of that amount from that number or name.
@@ -107,17 +129,22 @@ Turn off any method you don't want to offer. To stop online payments altogether,
 
 ## What isn't available
 
-- **Deposits or part payments.** A customer pays the full amount: online, by Vodafone Cash or InstaPay, or on delivery. You can't collect a deposit first and the rest later.
-- **A receipt image at checkout.** With Vodafone Cash and InstaPay the customer writes who the transfer came from and its transaction number; they can't attach a screenshot. Use the **Note for the customer** to ask for one on WhatsApp.
+- **Deposits on online payments.** A deposit works only with cash on delivery, and it's paid by Vodafone Cash or InstaPay. An online payment is always the full amount.
+- **Attaching a screenshot after ordering.** The customer attaches the transfer screenshot at checkout only.
 - **Bank transfer by account number** isn't offered as a payment method. To receive transfers into your bank account, use **InstaPay**.
 
 ## Common questions
 
 <AccordionGroup>
   <Accordion title="Can I ask customers for a deposit?">
-    Not at the moment — a customer pays the full amount: online, by Vodafone Cash or InstaPay, or on delivery. If you want orders paid before you ship them, turn **Cash on delivery** off so customers pay when they order.
+    Yes, on cash-on-delivery orders. Set up Vodafone Cash or InstaPay, then in **Store → Payments** turn on **Require a deposit** under **Cash on delivery** and choose the amount: the shipping fee, a fixed amount, or a percentage. The customer transfers the deposit when ordering and pays the rest to the courier. You confirm the deposit on the order before you ship. The steps are in [Ask for a deposit](#ask-for-a-deposit) above.
 
-    *Also asked: “Can customers pay part of the price upfront?”*
+    *Also asked: “Can customers pay part of the price upfront?” · “Can the customer pay the shipping first?”*
+  </Accordion>
+  <Accordion title="Can customers send me a screenshot of their transfer?">
+    Yes. In the Vodafone Cash or InstaPay form, set **Transfer screenshot** to **Optional** or **Required**. Customers attach it at checkout, and you see it on the order's **Payment** card.
+
+    *Also asked: “Where do I see the picture of the transfer?”*
   </Accordion>
   <Accordion title="Can customers pay me by Vodafone Cash or InstaPay without a payment provider?">
     Yes. In **Store → Payments**, press **Configure** next to **Vodafone Cash** or **InstaPay**, enter your wallet number or InstaPay address, and save. Customers then send the money straight to you, and you confirm each transfer on its order. It works together with cash on delivery and with online payments. The steps are in the **Vodafone Cash and InstaPay** section above.
