@@ -98,6 +98,45 @@ Here's the everyday flow for handling a new sale, from the order arriving to the
   After you mark an order **completed**, go back to **Store → Orders** and confirm it shows the new status. Anything still on **processing** is work you haven't finished yet.
 </Check>
 
+## Confirm an order with the customer
+
+For orders paid **on delivery**, you may want to be sure the customer means it before you prepare the order. From the **Order confirmation (تأكيد الطلب)** card you send the customer a WhatsApp message with a link; they tap it to confirm or cancel the order themselves, and their answer shows on the order.
+
+The card sits on the order page between the **Payment (الدفع)** and **Shipping (الشحن)** cards, and only for orders that meet all of these:
+
+- Paid **on delivery**, with no deposit on the order.
+- Status **processing** or **on hold**, and a total above zero.
+- Not yet handed to a shipping company, and no [Safka](/en/store/safka) products.
+
+<Steps>
+  <Step title="Open the order">
+    From **Store → Orders**, open an order paid on delivery and find the **Order confirmation** card.
+  </Step>
+  <Step title="Open the message in WhatsApp">
+    Press **Confirm with the customer on WhatsApp**. WhatsApp opens with a ready message to the customer's number, with the order link in it. **You press Send inside WhatsApp yourself**: Glowply never sends anything on its own. If the customer has no valid WhatsApp number, press **Copy the message** and send it another way.
+  </Step>
+  <Step title="Wait for the answer">
+    The card shows **Waiting for the customer** and when you opened WhatsApp. If nothing reached them, press **Send again**.
+  </Step>
+  <Step title="Read the answer">
+    When the customer taps the link they see their order total and choose to confirm or cancel, and the card updates with their answer and its time. If the customer tells you by phone or message instead, press **The customer confirmed to me directly** and it is recorded under your name.
+  </Step>
+</Steps>
+
+What each answer does:
+
+- **Customer confirmed:** the answer is recorded with a note on the order, and the order stays as it is so you can carry on preparing it.
+- **Customer cancelled:** the order's status becomes **cancelled** and its stock goes back, so it won't be prepared.
+- **No answer:** nothing changes. An order is never cancelled because the customer didn't reply, and the card keeps waiting. It's your call: send again, phone the customer, or carry on.
+
+Once the order is handed to a shipping company, the link can no longer confirm or cancel it and asks the customer to contact your store; the card stays as a record of what happened.
+
+In the Orders list, a small tag under the status shows where the confirmation stands: **Waiting for confirmation**, **Customer confirmed**, **Confirmed** (recorded by you or your team) or **Customer cancelled**. An order you never asked to confirm has no tag.
+
+<Note>
+  The link belongs to that one order and never shows the customer a phone number, address or payment details. If you reopen an order the customer cancelled by changing its status, the answer is cleared and the order is back as if it had never been asked.
+</Note>
+
 ## Update an order's status
 
 You change a status from inside the order. Open the order, choose the new **status**, and save.
