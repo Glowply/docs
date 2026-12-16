@@ -1,0 +1,159 @@
+---
+title: "Connect your WhatsApp number with Wawp"
+description: "Step by step with pictures: open a free Wawp account, link your WhatsApp number, copy the Instance ID and the Access token, and paste them into your store so cash-on-delivery customers get a confirmation message."
+---
+
+[Automatic order confirmation](/en/store/order-confirmation) sends your customers a WhatsApp message from your own number. A separate service called **Wawp** does the sending, so you link your number there first, then connect it to your store.
+
+You need a computer, the phone that has the WhatsApp number, and two people who can send that number a message.
+
+<Info>
+  Wawp is not part of Glowply. The pictures show its English version, and its screens can change.
+</Info>
+
+## Choose the number first
+
+<Warning>
+  **Don't use the number you chat from every day.** Use a separate number for your store's confirmation messages only, for two reasons:
+
+  - Wawp is not an official WhatsApp service, and WhatsApp can block a number that uses it.
+  - The free plan has 120 messages a month, and messages you send by hand from that phone can use them up too. When we tried it with a number in daily use, all 120 were gone within a day, and the store could send nothing.
+</Warning>
+
+Put the number on WhatsApp or WhatsApp Business on a phone, and make sure it can send and receive messages before you go on.
+
+## 1. Open a Wawp account
+
+<Steps>
+  <Step title="Open the sign-up page">
+    Go to [app.wawp.net/signup](https://app.wawp.net/signup).
+  </Step>
+  <Step title="Enter your details">
+    Type your name, email and phone number and press **Continue**, or press **Continue with Google**. Follow the steps Wawp shows you.
+
+    <Frame caption="Wawp's sign-up page">
+      <img src="/images/connect-wawp/signup.png" alt="Wawp sign-up form with full name, email address and phone number" width="380" />
+    </Frame>
+  </Step>
+  <Step title="Verify your email">
+    If **Email Verification Required** shows at the top of the page, press **Verify** and follow the message you get by email.
+  </Step>
+</Steps>
+
+## 2. Link your WhatsApp number
+
+<Steps>
+  <Step title="Open Linked Numbers">
+    In Wawp's side menu, press **Linked Numbers** (1), then **Connect number** (2).
+
+    <Frame caption="This account already has a number, so its button also says Upgrade. The free plan links one number.">
+      <img src="/images/connect-wawp/linked-numbers.png" alt="Wawp's Linked Numbers page with the menu item and the Connect number button marked" />
+    </Frame>
+  </Step>
+  <Step title="Open Linked devices on your phone">
+    On the phone that has the number, open WhatsApp:
+
+    - **Android:** press the three dots at the top, then **Linked devices**.
+    - **iPhone:** open **Settings**, then **Linked Devices**.
+
+    Then press **Link a device**.
+  </Step>
+  <Step title="Scan the code">
+    Point the phone's camera at the QR code on the Wawp page and wait a few seconds.
+
+    <Frame caption="The same steps in Wawp, under Setup Guide">
+      <img src="/images/connect-wawp/scan-steps.png" alt="Wawp's setup guide: open WhatsApp on your phone, then scan the QR code" width="560" />
+    </Frame>
+  </Step>
+  <Step title="Check that it is linked">
+    Your number shows in the table on the **Linked Numbers** page with a green dot next to it.
+  </Step>
+</Steps>
+
+## 3. Copy the two values
+
+Stay on the **Linked Numbers** page. Your store needs two values, and each has a copy button next to it:
+
+1. **Instance ID**: in the table, on the same line as your number.
+2. **Access token**: at the top of the page.
+
+<Frame caption="Press the copy button. You don't need to show the hidden value.">
+  <img src="/images/connect-wawp/copy-values.png" alt="The copy buttons of the Instance ID and the Access token on Wawp's Linked Numbers page" />
+</Frame>
+
+<Warning>
+  The **Access token** works like a password: whoever has it can send messages from your number. Paste it only in your store, and don't send it to anyone, in a message or in a picture.
+</Warning>
+
+## 4. Paste them into your store
+
+<Steps>
+  <Step title="Turn the app on">
+    In your **site dashboard**, open **Apps (التطبيقات)** (1), turn on **Automatic order confirmation (تأكيد الطلبات تلقائياً)** (2), and press **Open the app (افتح التطبيق)**.
+
+    <Frame>
+      <img src="/images/connect-wawp/turn-on-en.png" alt="The Apps page with Automatic order confirmation turned on" />
+    </Frame>
+  </Step>
+  <Step title="Paste the two values">
+    Paste the **Instance ID** (1) and the **Access token** (2), each in its own box, then press **Connect (ربط)** (3).
+
+    <Frame>
+      <img src="/images/connect-wawp/connect-form-en.png" alt="The Connect your number form with the two boxes and the Connect button marked" width="560" />
+    </Frame>
+  </Step>
+  <Step title="Wait for the answer">
+    Your store checks the values with Wawp. When they are right, the page says your number is connected.
+  </Step>
+</Steps>
+
+## 5. Activate the number
+
+Wawp doesn't let a new number send until **two different people** have sent it a WhatsApp message. Ask two friends or family members to send it anything, even "hello".
+
+If your store's page shows **One last step (خطوة أخيرة)**, this is what is missing.
+
+## 6. Send a test message
+
+On the app's page, under **Test message (رسالة تجربة)**, type another number that you can check and press **Send a test message (ابعت رسالة تجربة)**. When it arrives, you are done: new cash-on-delivery orders get the message on their own.
+
+## See how many messages are left
+
+In Wawp, open **Linked Numbers** and press **Number Protection Limits**. Under **Account Plan Monthly Quota** you see how many of the month's messages are used. **Max possible sends today** is what your number can still send today.
+
+<Frame caption="Here all 120 messages are used, so nothing more can be sent">
+  <img src="/images/connect-wawp/messages-left.png" alt="Wawp's Number Protection Limits panel showing 120 of 120 messages used" width="640" />
+</Frame>
+
+When the messages run out, your orders keep coming in as usual. [Confirm them by hand](/en/store/orders#confirm-an-order-with-the-customer), or move to a bigger plan in Wawp.
+
+## If something goes wrong
+
+<AccordionGroup>
+  <Accordion title="Connect number only offers me to upgrade">
+    Your Wawp account already has a number, and the free plan links one. Use the number that is there, or remove it in Wawp before you link another.
+  </Accordion>
+  <Accordion title="My store doesn't accept the two values">
+    Check that each value is in its own box: the **Instance ID** is the one on the same line as your number. Copy both again with the copy buttons, not by hand. Then check in Wawp that your number still has the green dot.
+  </Accordion>
+  <Accordion title="It is connected, but the test message doesn't arrive">
+    Check three things: two different people have messaged the number, there are messages left this month, and the number you typed is on WhatsApp.
+  </Accordion>
+  <Accordion title="The number was disconnected">
+    Open **Linked devices** in WhatsApp on your phone. If Wawp is not in the list, link the number again from step 2. Then open the app in your store and send a test message.
+  </Accordion>
+  <Accordion title="I shared my Access token by mistake">
+    Change it in your Wawp account, or ask Wawp's support to change it. Then paste the new one in your store under **Edit the Wawp details (تعديل بيانات Wawp)**.
+  </Accordion>
+</AccordionGroup>
+
+## Where to go next
+
+<CardGroup cols={2}>
+  <Card title="Automatic order confirmation" icon="message-circle-check" href="/en/store/order-confirmation">
+    Which orders get a message, and what the customer's answer does.
+  </Card>
+  <Card title="Orders" icon="receipt" href="/en/store/orders">
+    Follow your orders and confirm one by hand.
+  </Card>
+</CardGroup>
