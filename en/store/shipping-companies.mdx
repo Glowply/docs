@@ -1,11 +1,11 @@
 ---
 title: "Shipping companies"
-description: "Connect Aramex, DHL Express or J&T Express to your store, send orders to them from the order page, print the waybill and follow each shipment. In Store → Shipping → Shipping companies."
+description: "Connect Aramex, DHL Express or J&T Express to your store, send orders to them from the order page, print the waybill and follow each shipment. In Store → Delivery and shipping."
 ---
 
-A **shipping company** collects your parcels, delivers them to your customers and tells your store where each one is. You can connect **Aramex (أرامكس)**, **DHL Express** and **J&T Express** to your store. You'll find them in your **site dashboard** under **Store → Shipping (المتجر ← الشحن)**, on the **Shipping companies (شركات الشحن)** tab.
+A **shipping company** collects your parcels, delivers them to your customers and tells your store where each one is. You can connect **Aramex (أرامكس)**, **DHL Express** and **J&T Express** to your store. You'll find them in your **site dashboard** under **Store → Delivery and shipping (المتجر ← التوصيل والشحن)**, in the first step, **How you deliver (طريقة التوصيل)**.
 
-These three, and **Bosta (بوسطة)**, are the companies that connect to your store. Bosta connects with an API key; [Shipping](/en/store/shipping#connect-bosta) shows how. Shipping with another company, such as Egypt Post (البريد المصري)? Use self shipping: see [Ship with any other company](/en/store/shipping#ship-with-any-other-company).
+These three, and **Bosta (بوسطة)**, are the companies that connect to your store. Bosta connects with an API key; [Delivery and shipping](/en/store/shipping#connect-bosta) shows how. Shipping with another company, such as Egypt Post (البريد المصري)? Use self shipping: see [Ship with any other company](/en/store/shipping#ship-with-any-other-company).
 
 <Note>
   You need your own account with the company. Glowply connects your store to that account; the company delivers your orders and charges you under your agreement with it.
@@ -17,7 +17,7 @@ These three, and **Bosta (بوسطة)**, are the companies that connect to your 
 - **The tracking number and the shipment's status come back.** The order's status updates on its own: shipped, out for delivery, completed or returned.
 - **You print the waybill from the order page.** It is ready once the order is sent.
 
-Connecting a company doesn't switch **Self shipping (الشحن الذاتي)** off, and you can connect more than one company. You choose who ships each order.
+You can connect more than one company, and still ship any order yourself with **Self shipping (الشحن الذاتي)**. You choose who ships each order.
 
 ## Choose a company
 
@@ -41,7 +41,7 @@ Each company gives you account details to type into your store. Have them ready:
     - **API username** and **API password** — ask your DHL account manager for "MyDHL API" access, or request it on DHL's developer site. DHL then gives you both.
     - **DHL account number** — the shipper account number on your DHL contract and invoices.
 
-    DHL usually gives you test details first. Under **Advanced settings (إعدادات متقدمة)**, set **Environment** to **Test** while you use them, and to **Live** once DHL approves your account for real shipments.
+    DHL usually gives you test details first. Under **More details (optional) (بيانات إضافية (اختياري))**, set **Environment** to **Test** while you use them, and to **Live** once DHL approves your account for real shipments.
   </Accordion>
   <Accordion title="J&T Express">
     J&T gives you two pairs of details, from two places:
@@ -57,23 +57,26 @@ Each company gives you account details to type into your store. Have them ready:
 
 <Steps>
   <Step title="Open the company">
-    Go to **Store → Shipping**, open the **Shipping companies** tab, and press **Connect (ربط)** on the company's card.
+    Go to **Store → Delivery and shipping**. If delivery is already set up, press **Edit (تعديل)** next to **How you deliver (طريقة التوصيل)**. Choose **With a shipping company (ربط بشركة شحن)**, then press **Connect (اربطها)** next to the company. Its form opens under it.
   </Step>
   <Step title="Enter your account details">
-    Fill in the fields in the first section, which carries the company's name (for example **Your Aramex account details**). Next to each field you'll see the company's own name for it, so you can match it to what the company sent you.
+    Fill in the fields. Next to each field you'll see the company's own name for it, so you can match it to what the company sent you.
   </Step>
   <Step title="Say where parcels are collected from">
-    Under **Where parcels are collected from (الشحنات بتتستلم منين)**, type the **Pickup phone number**. The sender name, pickup address and pickup city are optional: left empty, your store's name and address are used. J&T Express also asks for the pickup governorate and area, as J&T names them.
+    Type the **Pickup phone number**. Open **More details (optional) (بيانات إضافية (اختياري))** for the sender name, pickup address and pickup city: left empty, your store's name and address are used. J&T Express also asks for the pickup governorate and area, as J&T names them.
   </Step>
   <Step title="Connect">
-    Press **Connect (ربط)**. Your store checks the details with the company first. When the company accepts them, you return to **Shipping companies** and the card shows **Connected (مربوطة)**.
+    Press **Connect account (اربط الحساب)**. Your store checks the details with the company first. When the company accepts them, it shows **Connected (متربطة)**.
+  </Step>
+  <Step title="Finish the steps">
+    Setting up delivery for the first time? Carry on to where you deliver and the price. Editing it later? Press **Save changes (حفظ التغييرات)**.
   </Step>
 </Steps>
 
-If the company doesn't accept the details, the reason appears at the top of the form, the fields to check are highlighted, and nothing is saved. Correct them and press **Connect** again.
+If the company doesn't accept the details, the reason appears in the form, the fields to check are marked, and nothing is saved. Correct them and press **Connect account** again.
 
 <Tip>
-  **Advanced settings (إعدادات متقدمة)** already hold the usual values. Change one only if the company told you to.
+  **More details (optional)** already holds the usual values. Change one only if the company told you to.
 </Tip>
 
 ## Ship an order
@@ -124,14 +127,14 @@ The box now shows **Shipped with**, the **Tracking number (رقم التتبع)*
 | **Returned to you** | The parcel came back to you. | **Returned (مرتجع)** |
 | **Needs attention** | A hold, a failed attempt or a refusal. | Stays as it is; the company's message appears in the box and in the order's notes |
 
-Once an order is completed, returned or cancelled, later updates from the company no longer change it. More about these statuses in [Shipping](/en/store/shipping#shipping-statuses).
+Once an order is completed, returned or cancelled, later updates from the company no longer change it. More about these statuses in [Delivery and shipping](/en/store/shipping#shipping-statuses).
 
 ## Change your details or disconnect
 
-On the **Shipping companies** tab, press **Manage (إدارة الربط)** on a connected company.
+Go to **Store → Delivery and shipping**, press **Edit (تعديل)** next to **How you deliver**, and find the connected company.
 
-- **To change details**, edit them and press **Save changes (حفظ التغييرات)**. Password fields stay empty: leave one empty to keep the saved value.
-- **To disconnect**, press **Disconnect … (فصل …)** at the bottom. You can no longer send new orders to that company. Orders already sent keep their tracking number, and their status stops updating.
+- **To change details**, press **Edit details (عدّل البيانات)**, change them and press **Save changes (حفظ التغييرات)**. Password fields stay empty: leave one empty to keep the saved value.
+- **To disconnect**, press **Unlink (فك الربط)** and confirm. You can no longer send new orders to that company. Orders already sent keep their tracking number, and their status stops updating. To bring the company back, you enter its details again.
 
 ## What isn't available
 
@@ -140,13 +143,13 @@ On the **Shipping companies** tab, press **Manage (إدارة الربط)** on a
 - **Cancelling an Aramex or DHL Express shipment from your dashboard.** Contact the company.
 - **Choosing the city or area from a list.** You type them as the company names them.
 - **Delivery outside Egypt.** Checkout covers Egypt's governorates.
-- **The company's own delivery prices at checkout.** Customers pay the prices you set under **Shipping prices (أسعار الشحن)**.
+- **The company's own delivery prices at checkout.** Customers pay the prices you set under **Delivery price (التوصيل بكام؟)**.
 
 ## Common questions
 
 <AccordionGroup>
   <Accordion title="The company didn't accept my details. What do I check?">
-    Check each field against what the company sent you; next to each field you'll see the company's own name for it. With **Aramex**, the PIN and the entity come from Aramex support, not from your Aramex dashboard. With **DHL Express**, make sure **Environment** under **Advanced settings** matches the details you have: Test or Live. With **J&T Express**, the API account and private key come from J&T's open platform, and the customer code and its password come from your J&T branch. If the details are right and the company still refuses them, ask the company whether your account is active for API use, or [contact support](/en/contact-support).
+    Check each field against what the company sent you; next to each field you'll see the company's own name for it. With **Aramex**, the PIN and the entity come from Aramex support, not from your Aramex dashboard. With **DHL Express**, make sure **Environment** matches the details you have: Test or Live. With **J&T Express**, the API account and private key come from J&T's open platform, and the customer code and its password come from your J&T branch. If the details are right and the company still refuses them, ask the company whether your account is active for API use, or [contact support](/en/contact-support).
 
     *Also asked: “Why won't Aramex connect to my store?” · “It says my details are wrong but I'm sure they're right.”*
   </Accordion>
@@ -171,7 +174,7 @@ On the **Shipping companies** tab, press **Manage (إدارة الربط)** on a
     *Also asked: “Can I ship some orders with Aramex and some with J&T?”*
   </Accordion>
   <Accordion title="Do I pay Glowply for shipping?">
-    No. The shipping company charges you under your agreement with it. Your customers pay the delivery prices you set in **Store → Shipping**.
+    No. The shipping company charges you under your agreement with it. Your customers pay the delivery prices you set in **Store → Delivery and shipping**.
 
     *Also asked: “Who do I pay for the shipping, Glowply or the company?”*
   </Accordion>
@@ -180,7 +183,7 @@ On the **Shipping companies** tab, press **Manage (إدارة الربط)** on a
 ## Where to go next
 
 <CardGroup cols={2}>
-  <Card title="Shipping" icon="truck" href="/en/store/shipping">
+  <Card title="Delivery and shipping" icon="truck" href="/en/store/shipping">
     Set what customers pay for delivery and where you deliver to.
   </Card>
   <Card title="Orders" icon="receipt" href="/en/store/orders">

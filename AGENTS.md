@@ -12,11 +12,11 @@
 
 A customer signs up at `glowply.com` → verifies their phone by code (WhatsApp first, SMS fallback) → Glowply automatically builds them a hosted website + store on a `<name>.myglowply.com` address (HTTPS is automatic). They sign in at `glowply.com` and land directly in **one place**:
 
-**Their site dashboard** — a white-labeled admin (Arabic + English toggle) where they run everything: the **Home page** (setup checklist, store stats, recent orders), **Store** (payments, shipping), **Products** (categories, product options, reviews, discounts), **Customers**, **Analytics**, **Branding & contact buttons**, **Store design** (pages, templates, popups) built with the **Builder**, **Content** (blog, media), **Marketing**, the **Ask Glowply** assistant, and **Settings** — which now holds **Subscription & Billing**. Billing is a **prepaid wallet**: you top up (bank card or mobile wallet) and the monthly subscription renews itself from the wallet balance. A free trial starts automatically; after it, renewals are charged from the wallet.
+**Their site dashboard** — a white-labeled admin (Arabic + English toggle) where they run everything: the **Home page** (site link, plan, and three stages: set up, share, analytics), **Products** (categories, product options, reviews, discounts), **Customers**, **Analytics** (sales and visitors), **Store** (payment settings, delivery and shipping, Store app, Store settings), **Store design** (pages, templates, Store information, menus, popups) built with the **Builder**, **Content** (blog, media), **Marketing**, the **Ask Glowply** assistant, and **Settings** — which now holds **Subscription & Billing**. Billing is a **prepaid wallet**: you top up (bank card or mobile wallet) and the monthly subscription renews itself from the wallet balance. A free trial starts automatically; after it, renewals are charged from the wallet.
 
 The old **account portal** at `/my-account/` has been **retired** and now forwards into the site dashboard. There is one area, not two — document the dashboard and its sections, and make clear which section a task lives in.
 
-The dashboard's setup checklist is 7 steps: **Your design → Your logo → Categories → Products → Delivery → Test order → Share link** (التصميم ← اللوجو ← الأقسام ← المنتجات ← التوصيل ← أوردر تجريبي ← شارك اللينك).
+The Home page takes a store through 3 stages: **Set up your site → Share your site → Analytics** (جهّز موقعك ← شارك موقعك ← التحليلات). Stage one has 4 steps: **The logo → The products → The design → The delivery** (اللوجو ← المنتجات ← التصميم ← التوصيل). A store's first order opens Analytics right away. (Was a 7-step checklist until 2026-12-15.)
 
 ## Terminology (use these exact terms; never invent synonyms)
 
@@ -26,7 +26,7 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 |---|---|---|
 | Glowply | جلوبلي | Brand. Tagline: "Where ideas glow." |
 | site dashboard / your dashboard | لوحة تحكم موقعك | The one place you work. White-labeled admin; Arabic ⇄ English toggle |
-| Home page | الصفحة الرئيسية | Dashboard home: setup checklist, store stats, recent orders |
+| Home page | الصفحة الرئيسية | Dashboard home: **Your site link / لينك موقعك** tile, plan, the three stages |
 | account portal | — (retired) | Old `/my-account/` area — retired; the URL now forwards into the site dashboard |
 | Subscription & Billing | الاشتراك والفواتير | Under **Settings**. Store owner only. Live and self-serve |
 | Subscription | الاشتراك | Trial → active → past due → cancelled |
@@ -41,12 +41,14 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 | Account (settings) | الحساب | Name/phone editable; email change via support |
 | Site management | إدارة الموقع | SSL, custom domain, open editor |
 | custom domain | النطاق المخصص | Requested via support, not self-serve |
-| Store | المتجر | Menu group → Payments (الدفع), Shipping (الشحن) |
-| Payments | الدفع | Under Store. Doc page: `store/payments` |
+| Store | المتجر | Menu group, under Analytics → Payment settings, Delivery and shipping, Store app, Store Settings |
+| Payment settings | إعدادات الدفع | Menu label since 2026-12-15 (was Payments / الدفع, still the page's own title). Under Store. Doc page: `store/payments` |
 | Cash on delivery | الدفع عند الاستلام | On Store → Payments; an on/off switch |
 | Vodafone Cash and InstaPay | فودافون كاش وإنستاباي | Section on Store → Payments (EGP stores only), between Cash on delivery and Online payments. The customer transfers straight to the merchant's wallet number or InstaPay address; the order arrives **On hold / معلّق** and the merchant confirms from the order's **Payment / الدفع** card (**Money received, confirm order / المبلغ وصل، أكّد الطلب** · **Money not received, cancel order / المبلغ ما وصلش، الغي الطلب**). No provider, no receipt upload; not part of the one-provider rule |
 | Online payments | الدفع أونلاين | One provider at a time — Kashier in Egypt: Card, Mobile Wallet, ValU, Souhoola, Aman, Contact Now. No deposits, no bank transfer by account number |
-| Shipping / delivery | الشحن / التوصيل | Under Store |
+| Delivery and shipping | التوصيل والشحن | Menu label since 2026-12-15 (was Shipping / الشحن). Under Store. Three steps: **How you deliver / طريقة التوصيل** (**I deliver myself / شحن ذاتي** or **With a shipping company / ربط بشركة شحن**, companies connect right there), **Where you deliver / بتوصّل فين؟**, **Delivery price / التوصيل بكام؟**, then **Activate delivery / فعّل التوصيل**. No tabs. Doc pages: `store/shipping`, `store/shipping-companies` |
+| Store app | تطبيق المتجر | Under Store. The store on customers' phones, with order notifications; on by default. Doc page: `store/store-app`. Not the merchant's own dashboard app |
+| Seasonal looks | أجواء المواسم | An app (Apps, group Store design), off by default; once on, its page is under Store. Looks: Christmas / الكريسماس, Winter / الشتا. Doc page: `store/seasonal-looks` |
 | Self shipping | الشحن الذاتي | Always on; the merchant ships the order themselves. The way to use a company that doesn't connect (Egypt Post) |
 | Products | المنتجات | Menu group → Categories, Product options, Reviews, Discounts |
 | Categories | الأقسام | Singular القسم. Was التصنيفات until 2026-10-26 |
@@ -57,8 +59,8 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 | Orders | الطلبات | |
 | Customers | العملاء | Menu group → Customers, Customer messages |
 | Customer messages | رسائل العملاء | **Was "Form submissions" / إرسالات النماذج.** Messages from your site's forms |
-| Analytics | التحليلات | Sales / product / revenue reports (also "Store analytics") |
-| Branding & contact buttons | الهوية وأزرار التواصل | Logo, store branding, and contact buttons (WhatsApp etc.) |
+| Analytics | التحليلات | Menu group → Overview on every store that sells; the other sales reports while the Advanced analytics (التحليلات المتقدمة) app is on; Live Events, Journeys and Website Analytics (moved from Marketing 2026-12-15) |
+| Store information | بيانات المتجر | **Was "Branding & contact buttons" / الهوية وأزرار التواصل** until 2026-12-15. Under Store design. Logo, store name, and contact buttons (WhatsApp etc.) |
 | Store design | تصميم المتجر | Menu group → Pages, Ready-made templates, Menus, Popups |
 | Pages | الصفحات | Edited with the Builder |
 | Ready-made templates | القوالب الجاهزة | Template library |
@@ -71,7 +73,7 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 | Content | المحتوى | Menu group → Blog, Images & files |
 | Blog | المدونة | Was "Posts" / المقالات |
 | Images & files | الصور والملفات | Media library. Under Content |
-| Marketing | التسويق | Menu group → SEO, Live Events, Journeys, Website Analytics, Connect your ads |
+| Marketing | التسويق | Menu group → SEO, Connect your ads |
 | SEO | الظهور في جوجل | Menu label = "Appear in Google" |
 | Live events | اللي بيحصل دلوقتي | |
 | Journeys | رحلة العميل | Customer journey |
@@ -85,7 +87,7 @@ Product facts to keep accurate: address is always `<name>.myglowply.com`; curren
 
 ## Style preferences
 
-- Mirror Arabic and English 1:1 — same structure, same examples, same screenshots. Arabic renders right-to-left automatically.
+- Mirror Arabic and English 1:1 — same structure, same examples, same screenshots. Arabic renders right-to-left through `rtl.css` (Mintlify doesn't do it by itself, whatever its docs say); pages need no `dir` attributes. Mintlify loads the file on its own, and its header explains when to recheck it.
 - Active voice, second person ("you" / "أنت" implied). One idea per sentence.
 - Sentence case headings in English; natural phrasing in Arabic.
 - Bold for UI you click: **Top up** / **شحن**. Always give both the visible label and (where helpful) the other language in parentheses on first mention.
@@ -96,7 +98,7 @@ Product facts to keep accurate: address is always `<name>.myglowply.com`; curren
 ## Content boundaries
 
 - Document only what the customer actually sees: the portal and the white-labeled site dashboard. Customers never see raw `wp-admin` chrome.
-- **Never expose internal vendor names** the customer doesn't see: Breakdance (it's "the Builder"), WordPress/WooCommerce (it's "your site"/"the Store"), Enhance, Akedly. Shipping companies are named: the **Shipping companies** tab shows **Bosta (بوسطة)**, **Aramex**, **DHL Express** and **J&T Express** by name, and those four are the only ones that connect; any other (Egypt Post etc.) is shipped under **Self shipping (الشحن الذاتي)**. Glowply's own billing page (**Subscription & Billing**) names **no** payment provider — it shows a "certified provider" plus bank-card / mobile-wallet options — so say "a certified payment provider" there. The store's **Payments** screen does name **Kashier** as its online payment provider, so name it when documenting how customers pay a store.
+- **Never expose internal vendor names** the customer doesn't see: Breakdance (it's "the Builder"), WordPress/WooCommerce (it's "your site"/"the Store"), Enhance, Akedly. Shipping companies are named: the **Delivery and shipping** page shows **Bosta (بوسطة)**, **Aramex**, **DHL Express** and **J&T Express** by name, and those four are the only ones that connect; any other (Egypt Post etc.) is shipped under **Self shipping (الشحن الذاتي)**. Glowply's own billing page (**Subscription & Billing**) names **no** payment provider — it shows a "certified provider" plus bank-card / mobile-wallet options — so say "a certified payment provider" there. The store's **Payments** screen does name **Kashier** as its online payment provider, so name it when documenting how customers pay a store.
 - Don't document admin-only settings (wallet unit price, plan/trial configuration) — those are internal, not customer-facing.
 - Don't reproduce the full WooCommerce or Breakdance manuals. Cover Glowply's UI and the common tasks thoroughly; keep deep third-party edge cases out.
 - One trial signup per phone number; Egyptian phone numbers at signup; one site per account — reflect these limits where relevant.
