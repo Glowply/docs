@@ -1,6 +1,6 @@
 ---
 title: "Store settings"
-description: "Choose your storefront's language, where you hear about new orders (WhatsApp, Telegram or email), how many related products show under each product, and whether product fields show. In Store → Store Settings."
+description: "Choose your storefront's language, where you hear about new orders (WhatsApp, Telegram or email), how many related products show under each product, whether product fields show, and when checkout asks customers for their email. In Store → Store Settings."
 ---
 
 **Store Settings (إعدادات المتجر)** holds the settings for your whole store. You'll find it in your **site dashboard** under **Store → Store Settings (المتجر ← إعدادات المتجر)**. Change what you need, then press **Save Changes (احفظ التغييرات)** at the bottom.
@@ -32,6 +32,16 @@ Under **Order Notifications (إشعارات الطلبات)**, tick where you wa
 
 **Fields your customer fills in (تفاصيل يكتبها عميلك)** lets customers type or pick details on a product before they add it to the cart, like a name to engrave. You add the fields on each product: see [Details your customer fills in](/en/store/products#details-your-customer-fills-in). Turn off **Show product fields in the store (اعرض الحقول دي في المتجر)** to hide every product's fields at once; the fields stay saved on your products.
 
+## Customer email at checkout
+
+**Customer email at checkout (إيميل العميل في صفحة الطلب)** decides when your checkout asks customers for their email. A digital product always asks for it, to send the download link.
+
+- **Only when needed (بس لما يلزم)**, the starting choice: for card payments, digital products and customer accounts. Cash on delivery orders skip it.
+- **On every order, optional (في كل طلب، اختياري)**: every customer sees the email box and can leave it empty.
+- **On every order, required (في كل طلب، إجباري)**: no order goes through without an email.
+
+Below it, **Create an account for every customer who writes their email (اعمل حساب لكل عميل يكتب إيميله)** gives the customer an account on your store with their order. They get an email with a link to set their password, then can sign in and follow their orders. Turning it on shows the email box on every order.
+
 ## Common questions
 
 <AccordionGroup>
@@ -39,6 +49,11 @@ Under **Order Notifications (إشعارات الطلبات)**, tick where you wa
     In **Store → Store Settings**, under **Order Notifications**, tick **WhatsApp**, **Telegram** or **Email** and press **Save Changes**. For Telegram, press **Connect Telegram** first.
 
     *Also asked: “Can I get the orders on WhatsApp?” · “How do I know someone ordered without opening the dashboard?”*
+  </Accordion>
+  <Accordion title="Can I make customers enter their email when they order?">
+    Yes. In **Store → Store Settings**, under **Customer email at checkout**, choose **On every order, required** and press **Save Changes**. To ask without forcing it, choose **On every order, optional**.
+
+    *Also asked: “How do I collect my customers' emails?” · “Why doesn't checkout ask for an email?”*
   </Accordion>
 </AccordionGroup>
 
