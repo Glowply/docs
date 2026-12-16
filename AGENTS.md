@@ -86,7 +86,7 @@ Product facts to keep accurate: address is always `<name>.myglowply.com`; curren
 
 ## Style preferences
 
-- Mirror Arabic and English 1:1 — same structure, same examples, same screenshots. Arabic renders right-to-left automatically.
+- Mirror Arabic and English 1:1 — same structure, same examples, same screenshots. Arabic renders right-to-left through `rtl.css` (Mintlify doesn't do it by itself, whatever its docs say); pages need no `dir` attributes. Mintlify loads the file on its own, and its header explains when to recheck it.
 - Active voice, second person ("you" / "أنت" implied). One idea per sentence.
 - Sentence case headings in English; natural phrasing in Arabic.
 - Bold for UI you click: **Top up** / **شحن**. Always give both the visible label and (where helpful) the other language in parentheses on first mention.

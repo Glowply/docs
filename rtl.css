@@ -1,0 +1,324 @@
+/*
+ * Right-to-left layout for the Arabic pages (/ar/...).
+ *
+ * WHY THIS FILE EXISTS
+ * Mintlify sets <html lang="ar"> on Arabic pages but never sets a text
+ * direction, so they render left to right: text on the left, full stops on the
+ * wrong end, step numbers and the sidebar on the wrong side.
+ *
+ * HOW IT IS LOADED
+ * Mintlify adds every .css file in this repository to every page by itself.
+ * docs.json does not mention this file, and there is nothing to import.
+ *
+ * WHY EVERY RULE STARTS WITH html[lang="ar"]
+ * - English pages never match, so they stay exactly as Mintlify ships them.
+ * - The live server already sends lang="ar" in the HTML, so Arabic pages are
+ *   right to left from the first paint. No JavaScript, no jump after loading.
+ * - Mintlify updates the attribute itself when the reader switches language or
+ *   presses Back without a full page load, so the direction follows.
+ *
+ * WHAT THE RULES DO
+ * Section 1 switches the direction; most of the page follows on its own. The
+ * other sections mirror the parts where Mintlify's theme says "left" or "right"
+ * outright. Each one takes a value the theme puts on one side, clears it, and
+ * puts the same value on the other side. Colors and sizes are never changed.
+ *
+ * WHEN TO CHECK IT
+ * The selectors match version 1 of Mintlify's theme. If docs.json ever gets
+ * "version": 2 (the `mint upgrade` command), the names change and this file
+ * needs a new pass. If a selector stops matching, that one part goes back to
+ * its left-to-right position; nothing else breaks.
+ *
+ * `mint dev` can run an older build of the theme than the live site. Where the
+ * two differ, the comment says so.
+ */
+
+/* Declares the theme's own layer order, word for word. It only matters for the
+   @layer block in section 5: without it, a browser that reads this file before
+   the theme would put "components" first and weaken the whole theme. */
+@layer properties, theme, base, components, utilities;
+
+
+/* ------------------------------------------------------------------ *
+ * 1. Direction
+ * ------------------------------------------------------------------ */
+
+html[lang="ar"] {
+  direction: rtl;
+}
+
+/* The frame of a code block stays left to right: copy button on the right, long
+   lines scroll to the right, as everywhere else on the web. */
+html[lang="ar"] :is(pre, .code-block) {
+  direction: ltr;
+}
+
+/* Code picks its direction from its own first letter, line by line in a block:
+   `/about` and `yourname.myglowply.com` stay left to right, while an Arabic
+   example such as the breadcrumb in marketing/seo/page-extras reads right to
+   left. Inline code also stops reordering the sentence around it. */
+html[lang="ar"] code {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+
+/* ------------------------------------------------------------------ *
+ * 2. Page frame: sidebar on the right, table of contents on the left
+ * ------------------------------------------------------------------ */
+
+html[lang="ar"] #sidebar-content {
+  left: auto;
+  right: 0;
+  padding-left: 0;
+  padding-right: 0.5rem;
+}
+
+/* 1024px is the theme's own width for showing the sidebar. Below it the page
+   has no sidebar, so there is no gap to move. */
+@media (min-width: 1024px) {
+  html[lang="ar"] #content-container {
+    margin-left: 0;
+    margin-right: var(--sidebar-width, 16.5rem);
+  }
+
+  html[lang="ar"] #content-container > div {
+    padding-left: 0;
+    padding-right: 3rem;
+  }
+}
+
+
+/* ------------------------------------------------------------------ *
+ * 3. Sidebar links (the desktop sidebar and the phone menu share them)
+ * ------------------------------------------------------------------ */
+
+html[lang="ar"] .sidebar-group-header {
+  padding-left: 0;
+  padding-right: 1rem;
+}
+
+/* !important because the theme writes the left padding in a style attribute. */
+html[lang="ar"] li[data-title] > a {
+  padding-left: 0.75rem !important;
+  padding-right: 1rem;
+  text-align: right;
+}
+
+/* The arrow of the language button sits at the far end of the button. */
+html[lang="ar"] #localization-select-trigger svg {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+
+/* ------------------------------------------------------------------ *
+ * 4. Table of contents ("On this page"): the line runs along the right
+ * ------------------------------------------------------------------ */
+
+html[lang="ar"] #table-of-contents-layout {
+  padding-left: 0;
+  padding-right: 2.5rem;
+}
+
+html[lang="ar"] .toc > .toc-item > a {
+  border-left-width: 0;
+  border-right-width: 1px;
+  border-right-style: solid;
+  padding-left: 0;
+  padding-right: 1rem;
+}
+
+/* Second-level headings: each nested item carries its own piece of the line. */
+html[lang="ar"] .toc-item .toc-item {
+  border-left-width: 0;
+  border-right-width: 1px;
+  border-right-style: solid;
+  padding-left: 0;
+  padding-right: 1rem;
+}
+
+/* Their indent. !important because `mint dev` writes it in a style attribute. */
+html[lang="ar"] .toc-item .toc-item > a {
+  padding-left: 0 !important;
+  padding-right: 1rem;
+}
+
+html[lang="ar"] .toc-item .toc-item ul {
+  margin-left: 0;
+  margin-right: -1rem;
+}
+
+
+/* ------------------------------------------------------------------ *
+ * 5. Page content
+ * ------------------------------------------------------------------ */
+
+/* Link icon that appears beside a heading on hover. */
+html[lang="ar"] .anchor-link {
+  margin-left: 0;
+  margin-right: -2.5rem;
+  padding-left: 1rem;
+  padding-right: 0;
+}
+
+html[lang="ar"] .anchor-link::before {
+  left: auto;
+  right: 0;
+}
+
+/* Bulleted lists. The theme draws the bullet itself, at a fixed left offset.
+   Numbered lists need nothing: the theme already handles both directions. */
+html[lang="ar"] .prose ul {
+  padding-right: 0;
+}
+
+html[lang="ar"] .prose ul > li {
+  padding-left: 0 !important;
+  padding-right: 2em !important;
+}
+
+html[lang="ar"] .prose ul > li::before {
+  left: auto;
+  right: 0.5em;
+}
+
+/* The same padding again, for the live site. There the theme's rule is
+   "!important" inside a layer, and the browser lets that beat every rule outside
+   the layer, including the one above. Only a rule in the same layer can win.
+   `mint dev` has no layers and uses the rule above. */
+@layer components {
+  html[lang="ar"] .prose ul > li {
+    padding-left: 0 !important;
+  }
+}
+
+/* Steps: number and line on the right, text to the left of them. */
+html[lang="ar"] .steps {
+  margin-left: 0;
+  margin-right: 0.875rem;
+}
+
+html[lang="ar"] .step > [data-component-part="step-number"] {
+  margin-left: 0;
+  margin-right: -13px;
+}
+
+html[lang="ar"] .step > div:last-child {
+  padding-left: 1px;
+  padding-right: 2rem;
+}
+
+html[lang="ar"] table th {
+  text-align: start;
+}
+
+/* Accordions. The closed arrow points at the title, so it has to point left. */
+html[lang="ar"] [data-component-part="accordion-title-container"] {
+  text-align: start;
+}
+
+html[lang="ar"] [data-component-part="accordion-caret-right"] {
+  transform: scaleX(-1);
+}
+
+/* Corner arrow on cards that open another site. */
+html[lang="ar"] [data-component-part="card-content-container"] .right-5 {
+  left: 1.25rem;
+  right: auto;
+  transform: scaleX(-1);
+}
+
+/* Previous and next page at the end of the article. */
+html[lang="ar"] #pagination svg {
+  transform: scaleX(-1);
+}
+
+html[lang="ar"] #pagination .text-right {
+  text-align: left;
+}
+
+
+/* ------------------------------------------------------------------ *
+ * 6. Search
+ * ------------------------------------------------------------------ */
+
+/* Mintlify's Arabic label is stored with the dots before the word. Left to
+   right is the one direction that shows them after it. */
+html[lang="ar"] #search-bar-entry .truncate,
+html[lang="ar"] #search-input:placeholder-shown {
+  direction: ltr;
+}
+
+html[lang="ar"] #search-input {
+  padding-left: 0;
+  padding-right: 30px;
+  text-align: right;
+}
+
+html[lang="ar"] [data-search-item="header-icon"] {
+  left: auto;
+  right: 0.75rem;
+}
+
+html[lang="ar"] [data-search-item="item-breadcrumb-separator"] {
+  transform: scaleX(-1);
+}
+
+
+/* ------------------------------------------------------------------ *
+ * 7. Phone: the bar under the header, and the menu it opens
+ * ------------------------------------------------------------------ */
+
+/* "Menu icon, section, arrow, page". The theme spaces these with left margins;
+   gaps work in both directions. */
+html[lang="ar"] #navbar button.text-left > .ml-4 {
+  margin-left: 0;
+  margin-right: 1rem;
+}
+
+html[lang="ar"] #navbar button.text-left .space-x-3 {
+  gap: 0.75rem;
+}
+
+html[lang="ar"] #navbar button.text-left .space-x-3 > * {
+  margin-inline: 0;
+}
+
+html[lang="ar"] #navbar button.text-left .space-x-3 svg {
+  transform: scaleX(-1);
+}
+
+/* The "more" button is now at the left edge, so the extra area that catches a
+   finger has to reach left, not over the search button beside it. */
+html[lang="ar"] #navbar button.after\:-right-4::after {
+  left: -1rem;
+  right: -0.25rem;
+}
+
+/* The menu slides in from the right, the side its button is on. --bleed is a
+   hidden strip past the screen edge that the live theme adds to the menu;
+   `mint dev` has none, so it counts as zero there. */
+html[lang="ar"] #mobile-nav {
+  margin-left: 0;
+  margin-right: calc(-1 * var(--bleed, 0px));
+  transform: none;
+}
+
+/* Closed position, used while the menu slides in or out. */
+html[lang="ar"] #mobile-nav:is([data-starting-style], [data-ending-style], [data-closed]) {
+  transform: translateX(calc(100% - var(--bleed, 0px) + 2px));
+}
+
+html[lang="ar"] #mobile-nav > [data-component-part="scroll-area"] > [data-component-part="scroll-area-viewport"] {
+  padding-left: 1rem;
+  padding-right: calc(1rem + var(--bleed, 0px));
+}
+
+/* Close button beside the open menu (shown to keyboard users). */
+html[lang="ar"] #mobile-nav > button.left-full {
+  left: auto;
+  right: 100%;
+  margin-left: 0;
+  margin-right: 1rem;
+}
