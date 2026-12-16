@@ -1,0 +1,136 @@
+---
+title: "Automatic order confirmation"
+description: "Send every cash-on-delivery customer a WhatsApp message from your own number, with a link to confirm or cancel the order. Connect your Wawp account, send a test, and let Bosta wait for the answer. In Apps → Automatic order confirmation."
+---
+
+With **Automatic order confirmation (تأكيد الطلبات تلقائياً)**, every customer who orders with **cash on delivery** gets a WhatsApp message from your number within minutes. The message has a link, and the customer confirms or cancels the order from it. You find it in your **site dashboard**, in **Apps (التطبيقات)**.
+
+The app is free on Glowply. The messages go out through **Wawp**, a separate service that links your WhatsApp number, and you need your own account there. Wawp's free plan has 120 messages a month.
+
+<Note>
+  You can also confirm an order by hand, with no app and no Wawp account: press a button on the order and send the message from your own WhatsApp. See [Confirm an order with the customer](/en/store/orders#confirm-an-order-with-the-customer).
+</Note>
+
+## Before you start
+
+<Warning>
+  Wawp is not an official WhatsApp service, and WhatsApp can block a number that uses it. Use a number you can do without, not your main business number. Your customers' names, phone numbers and order totals pass through Wawp.
+</Warning>
+
+You need:
+
+- A WhatsApp number you can spare for these messages.
+- A Wawp account with that number linked to it.
+- Two values from your Wawp account: the **Instance ID** and the **Access token**.
+
+{/* GUIDE: link the merchant guide for opening a Wawp account and linking the number here, once it exists. */}
+
+## Connect your number
+
+<Steps>
+  <Step title="Turn the app on">
+    Open **Apps (التطبيقات)** and turn on **Automatic order confirmation (تأكيد الطلبات تلقائياً)**, then open it.
+  </Step>
+  <Step title="Enter your Wawp details">
+    Under **Connect your number (اربط رقمك)**, paste the **Instance ID** and the **Access token** from your Wawp account and press **Connect (ربط)**. Your store checks them with Wawp first, and saves them only when the number is linked.
+  </Step>
+  <Step title="Activate a new number">
+    If the page shows **One last step (خطوة أخيرة)**, the number is new to Wawp. Ask two different people to send it a WhatsApp message. Until they do, Wawp refuses your messages.
+  </Step>
+  <Step title="Send a test message">
+    Under **Test message (رسالة تجربة)**, type a number you can check and press **Send a test message (ابعت رسالة تجربة)**. It counts as one of the month's messages.
+  </Step>
+</Steps>
+
+Orders placed from now on get the message on their own. Orders placed before you connected don't.
+
+### New numbers start slowly
+
+Wawp limits how many messages a new number can send in a day, and raises the limit on its own during the first week. When little is left, the page shows how many messages your number can still send today.
+
+Your store sends one message a minute, so the number doesn't look like it is sending spam. When several orders arrive together, the last message takes a few minutes.
+
+## Which orders get a message
+
+- The customer placed the order in your store and pays **cash on delivery**, with no deposit.
+- The order is **Processing (قيد التنفيذ)** or **On hold (معلّق)**, and it has no [Safka](/en/store/safka) products.
+- You haven't already asked this customer to confirm by hand.
+
+Orders you add yourself from the dashboard don't get a message. Each order gets one automatic message at most.
+
+## What you see on the order
+
+The **Order confirmation (تأكيد الطلب)** card on the order shows where it stands:
+
+| The card shows | What it means |
+|---|---|
+| **We will send the customer a confirmation message within minutes** | The message is waiting its turn. |
+| **Waiting for the customer (في انتظار رد العميل)** | The message was sent, with the time under it. Press **Send again** to send it once more from your own WhatsApp. |
+| **The automatic message was not sent** | The reason is next to it. Confirm with the customer yourself from the same card. |
+| **Customer confirmed** or **Customer cancelled** | The customer's answer, with its time. |
+
+What each answer does to the order is in [Confirm an order with the customer](/en/store/orders#confirm-an-order-with-the-customer). An order is never cancelled because the customer didn't answer.
+
+## Bosta waits for the answer
+
+If Bosta's automatic sending is on in your store, the app's page shows a switch: **Wait for the customer's confirmation before the order goes to Bosta (استنى تأكيد العميل قبل ما الطلب يروح لبوسطة)**. It is on from the start.
+
+- **The customer confirms:** the order goes to Bosta on its own.
+- **The customer cancels:** it doesn't go.
+- **No answer:** it keeps waiting, with no time limit. Call the customer and press **The customer confirmed to me directly** on the card, or send it yourself from the order's **Shipping (الشحن)** box.
+- **The message could not be sent:** the order goes to Bosta without waiting, so your shipping doesn't stop.
+
+If you turn the switch off, new orders go to Bosta without waiting. Orders already waiting keep waiting.
+
+<Warning>
+  Sending orders to Bosta in bulk from the orders list doesn't wait for the answer. It sends every order you selected.
+</Warning>
+
+## When messages stop
+
+If something stops your messages, a notice shows above your orders with the reason. Press **Open the settings (افتح الإعدادات)**.
+
+| It says | What you do |
+|---|---|
+| **Your WhatsApp is disconnected from Wawp** | Link the number again in Wawp, then send a test message. |
+| **Your Wawp details are no longer right** | Copy the details again from Wawp under **Edit the Wawp details (تعديل بيانات Wawp)** and save. |
+| **Your number is not active in Wawp yet** | Ask two different people to send it a WhatsApp message. |
+| **Your number reached its sending limit in Wawp** | Wait until Wawp allows more messages. Until then, confirm orders by hand. |
+| **Wawp did not answer** | Try a test message after a while. |
+
+Orders keep coming in as usual. An order whose message failed is not sent one later: confirm it from its card.
+
+## Turn it off or disconnect
+
+- **Turn the app off** from **Apps**: no messages are sent, and your Wawp details stay saved.
+- **Disconnect (فصل)** at the bottom of the app's page: your store forgets your Wawp details.
+
+Either way, orders whose message went out keep waiting for the customer, who can still answer. Orders whose message hasn't gone out go on without confirmation.
+
+## Common questions
+
+<AccordionGroup>
+  <Accordion title="Does Glowply send the messages from its own number?">
+    No. They go out from the number you link in your own Wawp account, so customers see your number.
+  </Accordion>
+  <Accordion title="What happens after the 120 free messages?">
+    Messages stop until your Wawp plan allows more. Your orders are not affected: confirm them by hand from the order, or move to a bigger plan in Wawp.
+  </Accordion>
+  <Accordion title="The customer says nothing arrived">
+    Open the order and read its **Order confirmation** card. If it says the message wasn't sent, the reason is next to it. If it was sent, press **Send again** to send it from your own WhatsApp, or call the customer.
+  </Accordion>
+  <Accordion title="Can the customer answer by replying to the message?">
+    No. The answer counts only from the link. If they reply or call you, press **The customer confirmed to me directly (العميل أكّدلي بنفسه)** on the order.
+  </Accordion>
+</AccordionGroup>
+
+## Where to go next
+
+<CardGroup cols={2}>
+  <Card title="Orders" icon="receipt" href="/en/store/orders">
+    Follow your orders and confirm one by hand.
+  </Card>
+  <Card title="Shipping" icon="truck" href="/en/store/shipping">
+    Set what customers pay for delivery and where you deliver to.
+  </Card>
+</CardGroup>
