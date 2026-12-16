@@ -48,6 +48,7 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 | Online payments | الدفع أونلاين | One provider at a time — Kashier in Egypt: Card, Mobile Wallet, ValU, Souhoola, Aman, Contact Now. No deposits, no bank transfer by account number |
 | Delivery and shipping | التوصيل والشحن | Menu label since 2026-12-15 (was Shipping / الشحن). Under Store. Three steps: **How you deliver / طريقة التوصيل** (**I deliver myself / شحن ذاتي** or **With a shipping company / ربط بشركة شحن**, companies connect right there), **Where you deliver / بتوصّل فين؟**, **Delivery price / التوصيل بكام؟**, then **Activate delivery / فعّل التوصيل**. No tabs. Doc pages: `store/shipping`, `store/shipping-companies` |
 | Store app | تطبيق المتجر | Under Store. The store on customers' phones, with order notifications; on by default. Doc page: `store/store-app`. Not the merchant's own dashboard app |
+| Seasonal looks | أجواء المواسم | An app (Apps, group Store design), off by default; once on, its page is under Store. Looks: Christmas / الكريسماس, Winter / الشتا. Doc page: `store/seasonal-looks` |
 | Self shipping | الشحن الذاتي | Always on; the merchant ships the order themselves. The way to use a company that doesn't connect (Egypt Post) |
 | Products | المنتجات | Menu group → Categories, Product options, Reviews, Discounts |
 | Categories | الأقسام | Singular القسم. Was التصنيفات until 2026-10-26 |
