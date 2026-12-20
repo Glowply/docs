@@ -36,7 +36,7 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 | Subscription length | مدة اشتراك | The other tab: pay once for 1, 3 (launch offer, **First time only / أول مرة بس**), 6 or 12 months |
 | renewal | التجديد | Monthly; charged from the wallet, not a card |
 | past due | متأخر الدفع | Renewal failed (wallet too low) |
-| payment methods | بطاقة بنكية / محفظة موبايل | Bank card (Visa/Mastercard, instant) or mobile wallet (Vodafone Cash, Orange Cash) |
+| payment methods | بطاقة بنكية / محفظة موبايل / إنستاباي / فودافون كاش | Under **How will you pay? / هتدفع إزاي؟**: bank card (Visa/Mastercard, instant), mobile wallet (Vodafone Cash, Orange Cash, minutes), and, when glowply.com offers them, InstaPay and Vodafone Cash transfers to Glowply (receipt screenshot, confirmed by the team within the hours shown, 24 as of 2026-12) |
 | Plan | الباقة | One plan: 699 EGP/month; 3 months 300 (once per account); 6 months 3,565 (save 15%); 12 months 5,872 (save 30%). As of 2026-12 |
 | Account (settings) | الحساب | Name/phone editable; email change via support |
 | Site management | إدارة الموقع | SSL, custom domain, open editor |
