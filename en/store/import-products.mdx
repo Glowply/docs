@@ -1,0 +1,120 @@
+---
+title: "Import and export products"
+description: "Add all your products at once from an Excel file, and take a copy of them as a file you edit and upload again."
+---
+
+If you have many products, you don't need to add them one by one. Write them in an Excel file, upload it to **your store**, and they all come in at once. You can also export your products to a file in the same layout, change prices or quantities in it, then upload it again.
+
+You find this in **your site dashboard** under **Products (المنتجات)**: the **Import (استيراد)** button at the top of the product list opens the **Import products (استيراد المنتجات)** screen, and the **Export (تصدير)** button downloads a file with all your products.
+
+<Info>
+  Nothing is saved before the whole file is checked. New products come in as a **Draft (مسودة)**, so your customers don't see them until you publish them.
+</Info>
+
+## Import your products
+
+<Steps>
+  <Step title="Download the template">
+    On the **Import products** screen, under **Start from the template (ابدأ من النموذج)**, press **Download (تحميل)**. You get an Excel file with the columns, two example products, and a second sheet, **How to fill**, that explains everything briefly.
+  </Step>
+  <Step title="Write your products">
+    Write each product on one row. A product with sizes or colours takes one row per **variant** (such as size S in white), with the product's name repeated on each of its rows. Cells about the whole product, such as the price, description, categories and photos, go on its first row only.
+
+    Delete the two example rows before uploading; a file that still holds them is not accepted.
+  </Step>
+  <Step title="Upload the file">
+    Drag the file onto the screen, or press **Browse (اختار من جهازك)**. An Excel (.xlsx) or CSV file is accepted. Every row is checked before anything is saved.
+  </Step>
+  <Step title="Fix the problems, if any">
+    If there are problems, they all show at once under **Problems in the file (مشاكل في الملف)**, each with its row number as Excel shows it, the cell's name, and a clear reason. Nothing is saved yet: fix the file, then press **Upload the corrected file (ارفع الملف بعد التصحيح)**.
+  </Step>
+  <Step title="Review what will happen and press Import">
+    Under **Your file is ready (الملف جاهز)** you see how many new products there are, how many products you have will be updated, and how many photos will be downloaded.
+
+    If a new product has the same name as a product in your store, you choose: **Skip them (تخطّاهم)**, the default, or **Add them anyway (ضيفهم برضه)**. This protects you from duplicates if you upload the same file twice.
+
+    Then press **Import (استورد)**.
+  </Step>
+  <Step title="Keep the page open until it finishes">
+    You see how many products and photos are done. Keep the page open until the import finishes. To stop, press **Stop (إيقاف)**; what was done before you stopped stays saved.
+
+    If you close the page or the connection drops, opening it again shows **An import didn't finish (فيه استيراد مخلصش)**. Press **Continue (كمّل)** to carry on where it stopped, without any product being repeated.
+  </Step>
+  <Step title="Publish the new products">
+    When it finishes, you see how many were added and updated. Press **Publish the new ones (انشر الجديد)** to publish the new products that have a price and a photo; the others stay drafts until you complete them on their page.
+
+    Photos that didn't come in are listed with the row, the link and the reason. Add them on the product's page, and don't upload the file again.
+  </Step>
+</Steps>
+
+## The file's columns
+
+The file's first row is the header row. The order of the columns doesn't matter, and a column the import doesn't know is left out with a notice.
+
+| Column | What you write in it |
+|---|---|
+| **Product ID** | Written by the export only. Don't change it: it tells which product a row is when you upload the file again. |
+| **Name** | Needed on every row, up to 200 characters. |
+| **Product code** | Optional, and unique in your store. If it matches a product's code, that product is updated. |
+| **Description** | Optional. A new line becomes a paragraph. |
+| **Price** | Needed for a new product without variants. For a product with variants, it is the price of every variant without its own. |
+| **Sale price** | Optional, and below the price. |
+| **Compare-at price** | Optional: if you fill it, it becomes the original price, and **Price** becomes the price after the discount. Don't fill it together with **Sale price**. |
+| **Status** | **Published** or **Draft**. Left empty, a new product comes in as a draft. |
+| **Quantity** | For a product without variants. Empty means the product is always available, and 0 means it is sold out. |
+| **Categories** | Separate them with commas, and write a sub-category like this: Men > T-shirts. A category you don't have yet is made. |
+| **Photos** | Links, separated by a comma or a new line, up to 12. The first is the main photo. |
+| **Option 1 name** and **Option 1 value** (up to 3) | Such as Size and S, or Color and White. |
+| **Variant price** | A price of this variant's own. Left empty, the variant takes the product's price and sale price. |
+| **Variant sale price** | Only together with **Variant price**. |
+| **Variant quantity** | This variant's quantity. Empty means it is always available. |
+| **Variant code** | Optional, and unique. |
+| **Variant photo** | One link. |
+
+Numbers are written as numbers only, in Arabic or Western digits, with no currency or words: 1,250 is right, and "120 EGP" is not.
+
+## Change products you have
+
+<Steps>
+  <Step title="Export your products">
+    Press **Export (تصدير)** at the top of the product list, or **Export all (صدّر الكل)** on the import screen. A file downloads with all your products in the template's columns.
+  </Step>
+  <Step title="Edit the file">
+    Change what you want, such as prices and quantities. An empty cell changes nothing, and no product or variant is deleted through the file.
+  </Step>
+  <Step title="Upload it again">
+    Upload the file on the **Import products** screen. Each product is recognised by its **Product ID** or **Product code**, so it is updated instead of added again. A new combination (such as size XL) is added as a new variant.
+  </Step>
+</Steps>
+
+<Note>
+  The product ID belongs to your store. If you upload a file exported from another store, its products are added as new products.
+</Note>
+
+## Photos
+
+- Write links starting with http or https to photos published on the internet.
+- Each link is downloaded once, even when several products use it. Links to photos already in your store, such as the links in an exported file, are not downloaded again.
+- A photo can be up to 8 MB. A photo that doesn't arrive within 20 seconds, or whose link doesn't work, is listed with the photos that didn't come in, and the product stays saved.
+
+## Limits
+
+- The file can be up to 10 MB, or less if your store's server doesn't take that size; the screen shows the real limit.
+- Up to 5,000 rows in a file.
+- Up to 500 new photos in a file. If you have more, split it into several files.
+
+If your file comes from another platform with English columns such as title, price and option1_name, upload it as it is.
+
+## Common questions
+
+<AccordionGroup>
+  <Accordion title="Why did some products stay drafts after publishing?">
+    **Publish the new ones** publishes a product that has a name, a price and at least one photo. A product missing one of them stays a draft; open it from **Products**, complete it, then publish it.
+  </Accordion>
+  <Accordion title="Can I delete products or change their options with the file?">
+    No. The file only adds and updates products. Deleting, and adding a new option to a product you have, are done on the product's page.
+  </Accordion>
+  <Accordion title="I uploaded the file twice. Are the products repeated?">
+    Products with a **Product ID** or a **Product code** are updated, not repeated. New products with the same name as a product in your store are skipped, unless you chose **Add them anyway**.
+  </Accordion>
+</AccordionGroup>

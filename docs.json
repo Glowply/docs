@@ -69,6 +69,7 @@
             "pages": [
               "ar/store/store-overview",
               "ar/store/products",
+              "ar/store/import-products",
               "ar/store/categories-tags",
               "ar/store/attributes",
               "ar/store/orders",
@@ -169,6 +170,7 @@
             "pages": [
               "en/store/store-overview",
               "en/store/products",
+              "en/store/import-products",
               "en/store/categories-tags",
               "en/store/attributes",
               "en/store/orders",
