@@ -62,7 +62,7 @@ The site dashboard labels below are what the customer actually sees (confirmed a
 | Analytics | التحليلات | Menu group → Overview on every store that sells; the other sales reports while the Advanced analytics (التحليلات المتقدمة) app is on; Live Events, Journeys and Website Analytics (moved from Marketing 2026-12-15) |
 | Store information | بيانات المتجر | **Was "Branding & contact buttons" / الهوية وأزرار التواصل** until 2026-12-15. Under Store design. Logo, store name, and contact buttons (WhatsApp etc.) |
 | Store design | تصميم المتجر | Menu group → Pages, Ready-made templates, Menus, Popups |
-| Pages | الصفحات | Edited with the Builder |
+| Pages | الصفحات | Two kinds. A page of text (policies, About us…) is made and edited in a form: **Add page / إضافة صفحة**, **Start from a template / ابدأ من قالب جاهز** (seven templates with [brackets] to fill in), **Show in the footer / يظهر في الفوتر**. A designed page (Home, Store pages) is edited with the Builder. Doc page: `site/pages` |
 | Ready-made templates | القوالب الجاهزة | Template library |
 | Menus | القوائم | The links of the store's header (and footer). Doc page: `site/menus`. Header = الهيدر, footer = الفوتر. Every store has two menus: Main menu = القائمة الرئيسية (the header's) and Footer menu = قائمة الفوتر (the footer's main list of links). No switches since 2026-12-21: saving either menu shows it; Reset the header/footer links = رجّع روابط الهيدر/الفوتر الأصلية puts the design's links back |
 | Popups | النوافذ المنبثقة | |
